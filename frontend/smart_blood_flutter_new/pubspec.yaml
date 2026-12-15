@@ -1,0 +1,69 @@
+name: smart_blood_flutter_new
+description: "Unified Blood Donor App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  provider: ^6.1.5
+
+  # HTTP Requests
+  http: ^1.5.0
+
+  # Navigation
+  go_router: ^16.2.1
+
+  # OpenStreetMap
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # GPS
+  geolocator: ^12.0.0
+
+  # URL Launcher
+  url_launcher: ^6.3.2
+
+  # Google Fonts
+  google_fonts: ^6.3.2
+
+  # SVG Support
+  flutter_svg: ^2.2.0
+
+  # Secure Storage (JWT, Refresh Token, User Session)
+  flutter_secure_storage: ^9.2.4
+
+  # Local Storage (Theme, Language, App Settings)
+  shared_preferences: ^2.5.3
+
+  # Date Formatting
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21

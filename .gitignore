@@ -1,0 +1,33 @@
+# Sensitive configuration
+application.properties
+**/application.properties
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+*.class
+
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/android/.gradle/
+**/ios/Pods/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+
+# Local archives
+*.zip
+
+# Flutter generated platform files
+**/linux/flutter/generated_*
+**/windows/flutter/generated_*
+**/macos/Flutter/GeneratedPluginRegistrant.swift
