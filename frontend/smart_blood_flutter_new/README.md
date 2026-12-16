@@ -1,17 +1,52 @@
-# smart_blood_flutter_new
+# Unified Blood Donor Application – Flutter Frontend
 
-A new Flutter project.
+This directory contains the Flutter frontend of the **Unified Blood Donor Application**, a mobile application designed to connect blood donors, hospitals, blood banks, and administrators through a centralized platform.
+
+## Features
+
+- Role-based login and registration.
+- Donor profile and availability management.
+- Hospital dashboard and blood request management.
+- Blood bank inventory management.
+- Admin management features.
+- Location-based services using OpenStreetMap.
+- REST API integration with the Spring Boot backend.
+
+## Technology Stack
+
+- Flutter
+- Dart
+- Provider
+- HTTP
+- GoRouter
+- Flutter Map
+- Geolocator
+- Flutter Secure Storage
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+- Running Spring Boot backend
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Installation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Navigate to the frontend directory.
+2. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+3. Configure the backend API base URL for your development environment.
+4. Connect an Android device or start an emulator.
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+For backend configuration and complete project setup, refer to the root `README.md`.
