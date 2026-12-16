@@ -114,6 +114,14 @@ The application follows a **client-server architecture**, with a Flutter mobile 
 | 7 | Install Dependencies | Execute `flutter pub get`. |
 | 8 | Run Application | Connect a device or start an emulator and execute `flutter run`. |
 
+**Frontend API Configuration**
+
+Before running the Flutter application, update the backend base URL in the API service files under `lib/core/api/` and the respective feature service folders to match your development environment.
+
+- Android Emulator: Use the host machine's emulator-accessible address.
+- Physical Android Device: Use your computer's local network IP address.
+- Ensure the backend server is running and accessible from the device.
+
 **Note:** Configure your own local credentials using environment variables. Never commit passwords, JWT secrets, or other sensitive configuration to the repository.
 
  🚀 Future Scope
